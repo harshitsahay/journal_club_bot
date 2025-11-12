@@ -1,0 +1,53 @@
+# Credentials - NEVER commit these!
+service_account.json
+*.json
+!requirements.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# API Keys
+*_token.txt
+*_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Flask
+instance/
+.webassets-cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files (optional - uncomment if you don't want to share data)
+# *.csv
+# *.xlsx
